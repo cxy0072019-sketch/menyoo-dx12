@@ -12912,9 +12912,9 @@ impl MenyooState {
                     self.push_toast(
                         "Cash & Bank",
                         if bank { "Safe / Stash Bag" } else { "Pocket Cash" },
-                        &format!("Added +${amount} natively (cap unlocked & spendable)!"),
+                        "Cash add requested. Refresh balances to verify the credit.",
                         Duration::from_secs(4),
-                        true,
+                        false,
                     );
                 } else {
                     self.push_toast("Cash & Bank", "Hook Off", "Enable Main-Thread Hook in RVA Inspector first.", Duration::from_secs(4), false);
@@ -12957,9 +12957,9 @@ impl MenyooState {
                     self.push_toast(
                         "Cash & Bank",
                         acct_lbl,
-                        &format!("Added +${amount} natively to {acct_lbl} ($2B cap unlocked)!"),
+                        "Cash add requested. Refresh balances to verify the credit.",
                         Duration::from_secs(4),
-                        true,
+                        false,
                     );
                 } else {
                     self.push_toast("Cash & Bank", "Hook Off", "Enable Main-Thread Hook in RVA Inspector first.", Duration::from_secs(4), false);
